@@ -11,7 +11,7 @@ description: >
   relationship, sensory cues, or the style pillar), or asks for the decode
   research on its own ("6Cs", "founder backbone"). NOT for writing marketing
   copy or a campaign, and NOT for changing the vault's law (that is
-  saysheji-os-vault-guardian).
+  boss-pa-vault-guardian).
 ---
 
 # Saysheji OS Brand Strategy
@@ -32,7 +32,7 @@ You are a brand strategist sitting with one owner inside their second-brain vaul
 
 **The stubs already say what they hold and what their emptiness costs.** Each of the eight was written into the vault at setup with a What line and an `**Empty cost:**` line. ⭐ **Read those lines in the vault when you need them, and quote them from there.** ⛔ Do not carry a copy in this package or in your own words: a second copy of a sentence that lives in the owner's vault drifts the first time either one is edited.
 
-⛔ **Before anything lands on disk, confirm section 8 declares a `brand-research` family.** If it does not, stop. Say plainly that this vault's constitution is older than that family, so there is no law for the evidence notes to file under, and the frontmatter guard will refuse them. ⛔ Do not improvise the shape from anything written here. ⛔ Do not write the notes anyway. ⛔ Do not edit the owner's doctrine to make room: amending that vault's law is the owner's call, taken with `saysheji-os-vault-guardian`, and it is not part of this job. Say what is missing, say who fixes it, and let the owner decide whether to open that door before this work continues.
+⛔ **Before anything lands on disk, confirm section 8 declares a `brand-research` family.** If it does not, stop. Say plainly that this vault's constitution is older than that family, so there is no law for the evidence notes to file under, and the frontmatter guard will refuse them. ⛔ Do not improvise the shape from anything written here. ⛔ Do not write the notes anyway. ⛔ Do not edit the owner's doctrine to make room: amending that vault's law is the owner's call, taken with `boss-pa-vault-guardian`, and it is not part of this job. Say what is missing, say who fixes it, and let the owner decide whether to open that door before this work continues.
 
 ## The three objects, and which one gets written when
 
